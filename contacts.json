@@ -1,0 +1,20 @@
+{
+  "leticia": [
+    "vinicius"
+  ],
+  "vini": [
+    "lets",
+    "teste"
+  ],
+  "vinicius": [
+    "leticia"
+  ],
+  "teste": [
+    "lets",
+    "leticia"
+  ],
+  "lets": [
+    "teste",
+    "vini"
+  ]
+}
