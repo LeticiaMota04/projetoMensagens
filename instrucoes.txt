@@ -16,7 +16,3 @@ fila do destinatário (1pt)
 7. Ao entrar no sistema, cada novo cliente deve solicitar ao servidor de mensagens para criar uma
 fila para ele. (1pt)
 8. Permitir a inclusão e exclusão de contados à lista de contatos do cliente (1pt)
-
-
-Fazer em python. 
-O Middleware deve ser um ja existente, usar o rabbitMQ se for viavel.
